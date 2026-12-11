@@ -1,0 +1,5 @@
+Segment,Customers,Avg_Recency_days,Avg_Frequency_orders,Avg_Monetary,Total_Revenue,Pct_Customers,Pct_Revenue,Suggested_Action
+Champions,1196,27.7,19.3,10731.2,12834470.9,20.3,73.9,"Reward them: loyalty perks, early access, ask for reviews and referrals."
+At Risk,1459,230.1,5.1,1948.5,2842867.2,24.8,16.4,Run a win-back campaign with a personal offer before they are gone.
+New / Recent,1250,28.3,3.1,857.5,1071864.3,21.3,6.2,Welcome them and encourage a 2nd and 3rd purchase with a small offer.
+Lost / Inactive,1973,394.9,1.4,317.1,625601.8,33.6,3.6,Send a cheap reactivation email. Accept that many will not return.

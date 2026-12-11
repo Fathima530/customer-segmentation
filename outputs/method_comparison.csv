@@ -1,0 +1,3 @@
+Method,Silhouette,Davies-Bouldin
+K-Means,0.365,0.93
+Hierarchical (Ward),0.257,1.166

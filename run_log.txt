@@ -1,0 +1,54 @@
+Loaded 1,067,371 rows, columns: ['Invoice', 'StockCode', 'Description', 'Quantity', 'InvoiceDate', 'Price', 'CustomerID', 'Country']
+Cleaned: 1,067,371 -> 779,425 rows, 5,878 customers
+
+RFM summary:
+        Recency  Frequency  Monetary
+count   5878.0     5878.0    5878.0
+mean     201.3        6.3    2955.9
+std      209.3       13.0   14440.9
+min        1.0        1.0       3.0
+25%       26.0        1.0     342.3
+50%       96.0        3.0     867.7
+75%      380.0        7.0    2248.3
+max      739.0      398.0  580987.0
+
+Skewness before log:
+ Recency       0.89
+Frequency    12.64
+Monetary     25.07
+dtype: float64
+Skewness after log:
+ Recency     -0.49
+Frequency    1.00
+Monetary     0.27
+dtype: float64
+
+Choosing k:
+  k  inertia  silhouette  davies_bouldin
+ 2 8588.985       0.439           0.873
+ 3 6354.343       0.348           1.036
+ 4 4921.233       0.365           0.930
+ 5 4099.106       0.342           0.950
+ 6 3554.696       0.335           0.964
+ 7 3194.501       0.307           0.981
+ 8 2902.434       0.303           0.986
+ 9 2656.562       0.293           1.000
+10 2467.378       0.291           1.002
+
+Using k = 4
+
+Method comparison:
+              Method  Silhouette  Davies-Bouldin
+            K-Means       0.365           0.930
+Hierarchical (Ward)       0.257           1.166
+Agreement between the two methods (adjusted Rand index): 0.45
+
+Segment profile:
+                  Customers  Avg_Recency_days  Avg_Frequency_orders  Avg_Monetary  Total_Revenue  Pct_Customers  Pct_Revenue
+Segment                                                                                                                    
+Champions             1196              27.7                  19.3       10731.2     12834470.9           20.3         73.9
+At Risk               1459             230.1                   5.1        1948.5      2842867.2           24.8         16.4
+New / Recent          1250              28.3                   3.1         857.5      1071864.3           21.3          6.2
+Lost / Inactive       1973             394.9                   1.4         317.1       625601.8           33.6          3.6
+
+Done. See 'outputs/' and 'model/'.
