@@ -2,7 +2,7 @@
 
 Groups online-retail customers into four segments (Champions, At Risk, New / Recent, Lost / Inactive) so a business can treat each group differently.
 
-**Live app:** [http://localhost:8501/)
+**Live app:**   https://customer-segmentation-bbxdw2nvvkhcpditsrze3d.streamlit.app/
 
 ## Problem
 Sending the same offer to every customer wastes money. This project groups customers by buying behaviour and suggests an action for each group.
